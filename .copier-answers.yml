@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 5.2.0
+_src_path: https://github.com/epics-containers/ioc-template
+arm64: false
+description: Generic IOC for the areaDetector simulation detector
+git_platform: github.com
+github_org: huw-dls
+name: ioc-adsim-demo
